@@ -57,3 +57,12 @@ so basically it works as a companion and i know how lonely you are, trust me you
 |8    |Battery Baterai Lipo 1S 3.7V 1200mAh 103040|1  |40000|40000    |50573.0                       |$2.5        |https://shopee.co.id/Battery-Baterai-Lipo-1S-3.7v-3.7Volt-1200mAh-103040-printer-speaker-i.7849796.18590600205                                         |
 |9    |Jepit Aligator Slim 5cm-6cm isi 12pc       |1  |12000|12000    |15172.0                       |$0.75       |https://shopee.co.id/Jepit-Aligator-Slim-5cm-6cm-isi-12-pc-Jepit-Buaya-Jepit-Rambut-i.17057716.29993157283                                             |
 |total|                                           |   |     |Rp.227000|Rp.287000                     |$15         |                                                                                                                                                       |
+
+
+# disclaimer
+
+this casing is need some update because for now i don't plan to use the case, my main focus is bare pcb tech
+here is the onshape link
+
+![onshape link](https://cad.onshape.com/documents/ea054091481b97353f71dda0/w/845998e71ba57404716bc6ab/e/e78cfadf70a14c87a89c1205)
+
