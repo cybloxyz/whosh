@@ -1,5 +1,6 @@
 # WHOSHHH
 <img width="3060" height="4080" alt="20261203_104619" src="https://github.com/user-attachments/assets/0e4cfbfd-6eeb-4b7c-acb1-b8aa9dc377bc" />
+here you can see the demo ![whosh demo](https://youtube.com/shorts/Oo9JBmusVDg?si=braSEeMSV7qPCM4I)
 
 i actually have no idea why i give the 'WHOSH' name, i just out of creativity now, in the next update i will update the name to something like xxx.v2!
 
